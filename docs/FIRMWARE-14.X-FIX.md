@@ -151,8 +151,7 @@ Then:
 
 ## Source and license
 
-Fork and firmware 14.x fix by **jxzvyy**
-([@jxzvyy](https://github.com/jxzvyy)).
+Fork and firmware 14.x fix by [jxzvyy](https://github.com/jxzvyy).
 
 The port and its documentation come from PrimetimeFluff and the upstream PC
 port authors. The helper programs link the PS5 payload SDK CRT, which is

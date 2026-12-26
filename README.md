@@ -266,7 +266,7 @@ The PS5 port was developed with **OpenAI Codex**, including implementation, debu
 
 **PrimetimeFluff** directed the project, supplied the hardware and game dumps, performed console testing, reported issues, and validated the release.
 
-**jxzvyy** ([@jxzvyy](https://github.com/jxzvyy)) rebuilt the firmware 14.x helper programs, added the folder build script and fix notes, and published the patched release.
+[jxzvyy](https://github.com/jxzvyy) rebuilt the firmware 14.x helper programs, added the folder build script and fix notes, and published the patched release.
 
 Credit belongs to the upstream PC port developers and the authors of the PS5 homebrew SDK, graphics stack, shader compiler, and other dependencies.
 
