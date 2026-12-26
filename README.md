@@ -11,6 +11,8 @@ Based on the upstream native PC port by shihabal3amri.
 
 [Upstream project](https://github.com/shihabal3amri/tekken-tag-tournament-2-pc)
 
+> **Fork note - firmware 14.x fix:** The official `01.000.059` helper programs stop on firmware 14.00 and newer with `Installer heartbeat stopped` ([upstream issue #5](https://github.com/PrimetimeFluff/tekken-tag-tournament2-ps5/issues/5)). This fork rebuilds `tekken-installer.elf` and `tekken-cache-writer.elf` for firmware 14.00 to 14.42 and keeps every other file from the official release. Download the fixed folder as [`PPSA99536-14.42.zip`](https://github.com/jxzvyy/tekken-tag-tournament2-ps5/releases/tag/01.000.059-14.42), or run `tools/get-ps5-app.ps1` to build it from the official ZIP. Details, checksums and test status: [docs/FIRMWARE-14.X-FIX.md](docs/FIRMWARE-14.X-FIX.md).
+
 ## Requirements
 
 - A PS5 homebrew environment capable of launching native applications through ShadowMount.
@@ -58,6 +60,8 @@ Your PS5 should now contain both files at these exact paths:
 File names and paths are case-sensitive.
 
 ### Step 2 — Install the PS5 application
+
+On firmware 14.00 to 14.42, use the fixed `PPSA99536-14.42.zip` from [this fork's release](https://github.com/jxzvyy/tekken-tag-tournament2-ps5/releases/tag/01.000.059-14.42), or run `tools/get-ps5-app.ps1` to build the same folder from the official `PPSA99536.zip`. The steps below apply to both ZIP files.
 
 1. Download `PPSA99536.zip` from the [latest GitHub release](https://github.com/PrimetimeFluff/tekken-tag-tournament2-ps5/releases/tag/01.000.059).
 2. Extract the ZIP archive.
