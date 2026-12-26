@@ -1,6 +1,6 @@
 # Firmware 14.x fix for the helper programs
 
-This fork fixes upstream issue #5. On firmware 14.00 and newer, the official
+This branch fixes upstream issue #5. On firmware 14.00 and newer, the official
 `01.000.059` app stops at about 5% during `EXTRACTING GAME DATA` with:
 
 ```text
@@ -83,7 +83,7 @@ Official release ZIP `PPSA99536.zip` (tag `01.000.059`):
 95962deb9a6833747d0fb5dd7b5faeab89de21405e1a663cf11f3943ed4cffd8
 ```
 
-Ready patched ZIP `PPSA99536-14.42.zip` (fork release `01.000.059-14.42`):
+Ready patched ZIP `PPSA99536-14.42.zip` (release `01.000.059-14.42`):
 
 ```text
 ddb477c0785d4d4e58b0749f5ed0dede65d717d2b0ce4efebb0986473917ba5b
@@ -97,10 +97,10 @@ release.
 
 Use the folder method only. Do not use a PKG file.
 
-Option A: download `PPSA99536-14.42.zip` from the fork release
-`01.000.059-14.42`, check its SHA-256, and extract it.
+Option A: download `PPSA99536-14.42.zip` from the `01.000.059-14.42`
+release, check its SHA-256, and extract it.
 
-Option B: run the helper script from this fork:
+Option B: run the helper script from this repository:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\get-ps5-app.ps1
@@ -151,7 +151,7 @@ Then:
 
 ## Source and license
 
-This fork and its firmware 14.x fix are maintained by **jxzvyy**
+Fork and firmware 14.x fix by **jxzvyy**
 ([@jxzvyy](https://github.com/jxzvyy)).
 
 The port and its documentation come from PrimetimeFluff and the upstream PC

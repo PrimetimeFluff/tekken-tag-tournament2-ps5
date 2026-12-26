@@ -5,11 +5,12 @@ Builds the Tekken Tag Tournament 2 PS5 app folder for firmware 14.00 to 14.42.
 
 .DESCRIPTION
 Downloads the official release 01.000.059 ZIP, checks its SHA-256, extracts it,
-replaces the two helper programs with the rebuilt 14.x versions from this fork,
+replaces the two helper programs with the rebuilt 14.x versions from this
+repository,
 and checks their SHA-256 values and the app folder layout.
 
 The fixed helper programs are in the payloads folder next to this tools folder.
-Run this script from a clone or extracted copy of this fork.
+Run this script from a clone or extracted copy of this repository.
 
 .EXAMPLE
 powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\get-ps5-app.ps1
