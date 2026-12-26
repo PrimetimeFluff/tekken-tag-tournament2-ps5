@@ -1,6 +1,6 @@
 # Firmware 14.x fix for the helper programs
 
-This branch fixes upstream issue #5. On firmware 14.00 and newer, the official
+This build fixes upstream issue #5. On firmware 14.00 and newer, the official
 `01.000.059` app stops at about 5% during `EXTRACTING GAME DATA` with:
 
 ```text

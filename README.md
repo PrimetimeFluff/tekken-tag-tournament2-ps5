@@ -17,7 +17,7 @@ The official `01.000.059` helper programs stop on firmware 14.00 and newer with:
 Installer heartbeat stopped. Output retained; relaunch to recheck.
 ```
 
-This branch fixes that ([upstream issue #5](https://github.com/PrimetimeFluff/tekken-tag-tournament2-ps5/issues/5)):
+This build fixes that ([upstream issue #5](https://github.com/PrimetimeFluff/tekken-tag-tournament2-ps5/issues/5)):
 
 - `tekken-installer.elf` and `tekken-cache-writer.elf` are rebuilt for firmware 14.00 to 14.42.
 - Every other file is the same as the official `01.000.059` release, byte for byte.
@@ -31,17 +31,17 @@ Download `PPSA99536-14.42.zip` from [Releases](../../releases), or run `tools/ge
 1. Prepare your own Xbox 360 copy of **Tekken Tag Tournament 2 (USA, Europe)** and the matching **Title Update 3**. Do not extract either file.
 2. Rename the disc image to `tekken.iso` and put both files in `/data/ttt2/` on the PS5. See [Step 1](#step-1--prepare-your-xbox-360-game-files).
 3. Get the app folder for your firmware:
-   - Firmware 14.00 to 14.42: `PPSA99536-14.42.zip` from [Releases](../../releases), or build it with `tools/get-ps5-app.ps1`.
+   - Firmware 14.00 to 14.42: `PPSA99536-14.42.zip` from [Releases](../../releases), or build it with `tools/get-ps5-app.ps1` (Windows PowerShell).
    - Firmware 13.60 and older: `PPSA99536.zip` from the [official release](https://github.com/PrimetimeFluff/tekken-tag-tournament2-ps5/releases/tag/01.000.059).
 4. Close Tekken, copy the `PPSA99536` folder to `/data/homebrew/PPSA99536`, rescan in ShadowMount, and start **Tekken Tag Tournament 2**.
 5. Keep the app open while it extracts the game data and prepares shaders. Later starts skip this work.
 
-You need about 25 GB of free space on the PS5. A fresh start can take several minutes.
+A fresh start can take several minutes.
 
 ## Requirements
 
 - A jailbroken PS5 with a homebrew environment that can launch native applications through ShadowMount (ShadowMountPlus), and a payload loader on port 9021.
-- On firmware 14.00 to 14.42, the fixed helper programs in this branch (see [Firmware 14.x fix](#firmware-14x-fix)).
+- On firmware 14.00 to 14.42, the fixed helper programs in this build (see [Firmware 14.x fix](#firmware-14x-fix)).
 - **Tekken Tag Tournament 2 (USA, Europe)** — Xbox 360 disc image (ISO).
 - **Title Update 3 (TU3)** matching the supported Xbox 360 game version.
 - About 25 GB of free space on the PS5 for the ISO (8.74 GB), extracted game data, shader cache, and saves.
@@ -52,7 +52,7 @@ Other regional revisions, modified disc images, and PS3 or Wii U versions have n
 
 Commercial game files are not included. Users must provide their own legally obtained Xbox 360 game dump and matching title update.
 
-Testing has covered one homebrew PS5 setup. Compatibility across other firmware versions and game revisions remains to be established.
+The official build was tested on one homebrew PS5 setup. The firmware 14.42 fixed build was tested on a second setup. Compatibility across other firmware versions and game revisions remains to be established.
 
 ## Installation
 
@@ -60,7 +60,7 @@ Testing has covered one homebrew PS5 setup. Compatibility across other firmware 
 
 Obtain a disc image from your own copy of **Tekken Tag Tournament 2 (USA, Europe) — Xbox 360** and rename the ISO file to exactly `tekken.iso`. Do not extract the ISO or modify its contents.
 
-Put the ISO and the matching **Title Update 3 (TU3)** file on the PS5 at these exact paths:
+Put the ISO and the matching **Title Update 3 (TU3)** file on the PS5 at these exact paths (use FTP on port 2121 with no password, or the ShadowMountPlus web page at `http://PS5-IP:10101`):
 
 ```text
 /data/ttt2/tekken.iso
@@ -88,7 +88,7 @@ Then, for either ZIP:
 
 1. Extract the ZIP archive.
 2. Close any running Tekken Tag Tournament 2 application.
-3. Copy the extracted `PPSA99536` folder to `/data/homebrew/PPSA99536` on the PS5. Use FTP on port 2121 with no password, or the ShadowMountPlus web page at `http://PS5-IP:10101`.
+3. Copy the extracted `PPSA99536` folder to `/data/homebrew/PPSA99536` on the PS5.
 4. Rescan and install the application through ShadowMount.
 5. Launch **Tekken Tag Tournament 2**.
 
@@ -146,7 +146,7 @@ The following features have been tested:
 - Automatic first-run game-data extraction.
 - Automatic shader preparation and caching.
 - Subsequent launches that skip preparation when the installation is current.
-- Firmware 14.42 with the rebuilt helper programs in this branch (see [docs/FIRMWARE-14.X-FIX.md](docs/FIRMWARE-14.X-FIX.md)).
+- Firmware 14.42 with the rebuilt helper programs in this build (see [docs/FIRMWARE-14.X-FIX.md](docs/FIRMWARE-14.X-FIX.md)).
 
 This is a release candidate.
 
