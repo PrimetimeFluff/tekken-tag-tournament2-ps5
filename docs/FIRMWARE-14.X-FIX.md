@@ -124,10 +124,11 @@ Then:
 ## Test status
 
 - Tested on a PS5 with firmware 14.42 (25-26 December 2026), folder method:
-  the helper hashes on the console match the values above, the installer
-  log shows `bytes=975144` and `100/100 Extraction complete; validating game
-  data`, shader preparation finished (`6371/6371`, 0 failed), and the game
-  started. The runtime log shows five game runs with this folder.
+  the helper hashes on the console match the values above, the app log
+  (`runtime-maxspeed.log`) shows `bytes=975144` and `100/100 Extraction
+  complete; validating game data`, shader preparation finished (`6371/6371`,
+  0 failed), and the game started. The app log also shows multiple game runs
+  with this folder.
 - Not tested on firmware 14.00 to 14.23 or 14.40. These versions use the same
   kernel layout and the same rebuilt startup code.
 - Not tested on firmware 13.60 and older. This fix is for firmware 14.00 to
@@ -137,7 +138,7 @@ Then:
 ## Open upstream issues not fixed here
 
 - #1 `cannot open runtime-maxspeed.log`: setup issue. Check that `/data/ttt2`
-  exists, is writable, and has free space. Needs a PS5 test with the new
+  exists, is writable, and has free space. Not rechecked with the fixed
   folder.
 - #2 no controller rumble: needs input code changes and a PS5 test.
 - #3 English only: the ISO contains other languages, but the port has no
